@@ -1,0 +1,142 @@
+.main{
+  background-image: url("https://img.magnific.com/premium-photo/summer-season-snack-ice-cream-blue-background-with-text-space-flat-cartoon-style-ice-cream-high-qual_721440-14207.jpg?semt=ais_hybrid&w=740&q=80");
+}
+.title{
+  text-align: center;
+  color: burlywood;
+  background-color: aliceblue;
+}
+.introduction{
+   text-align: center;
+  color: burlywood;
+  background-color: aliceblue
+
+}
+.I1{
+  width:350px;
+  display:block;
+  margin:auto;
+  transition: transform 0.3s ease;
+}
+.I1:hover {
+  transform: scale(1.1);
+}
+.choc{
+  width:20px
+}
+.cream1{
+  text-align: center;
+  color: brown;
+  background-color: antiquewhite;
+}
+.dec {
+  text-align: center;
+}
+.chocmage{
+  width:350px;
+
+  display:block;
+  margin:auto;
+  border: gold;
+}
+.chocbutton{
+    display:block;
+  margin:auto;
+  height: 60px;
+  background-image: url("https://img.magnific.com/free-vector/flat-world-chocolate-day-background-with-chocolate-sweets_23-2149430827.jpg?semt=ais_hybrid&w=740&q=80");
+font-family:cursive;
+  transition: transform 0.3s ease;
+color: #1D0200;
+}
+.chocbutton:hover{
+    transform: scale(1.1);
+
+}
+.cream2{
+  text-align: center;
+color: maroon;
+background-color: pink;
+
+}
+.strawb{
+  background-image: url(https://t3.ftcdn.net/jpg/04/42/03/68/360_F_442036845_rnPLFdq3OSiAVCysg9edmzh7lzHd0KZU.jpg);
+  height: 50px;
+   display:block;
+  margin:auto;
+  color:maroon;
+  font-family: Verdana;
+  font-style: italic;
+  transition: transform 0.3s ease;
+}
+.strawb:hover{
+      transform: scale(1.1);
+
+}
+footer{
+  text-align: center;
+  color: burlywood;
+  background-color: aliceblue;
+}
+.bgc{
+  background-image: url("https://img.magnific.com/premium-photo/abstract-brown-background-mocha-mousse-color-2025-minimalistic-contemporary-illustration_1131930-42383.jpg?semt=ais_hybrid&w=740&q=80");
+}
+.choch2{
+  display:block;
+  margin:auto;
+  height: 400px;
+}
+.p1{
+  text-align: center;
+  background-color: antiquewhite;
+  color: brown;
+  font-family: cambria;
+    font-size:x-large;
+}
+.p2{
+  text-align: center;
+  background-color: blanchedalmond;
+  color: peru;
+  font-size:x-large;
+}
+.p3{
+  text-align: center;
+  background-color: #1D0200;
+  color: antiquewhite;
+    font-size:x-large;
+}
+.headS{
+  text-align: center;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+.bgS{
+  background-image: url("https://img.magnific.com/free-photo/abstract-paper-cut-waves-shades-pink_779267-3575.jpg?semt=ais_hybrid&w=740&q=80");
+}
+.cone{
+  display:block;
+  margin:auto;
+
+}
+.HS{
+  color:maroon;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.quote{
+  color: maroon;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.par1{
+  background-color: maroon;
+font-size: x-large;
+font-family: Arial, Helvetica, sans-serif;
+color: beige;
+}
+.par2{
+  background-color: palevioletred;
+font-size: x-large;
+
+}
+.par3{
+  color: brown;
+  font-size: x-large;
+}
